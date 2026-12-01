@@ -5,7 +5,7 @@ Full-stack developer building AI-assisted tools, workflow automation, documentat
 I work mostly with TypeScript, React/Next.js, Node.js, Python/FastAPI, Convex, Cloudflare, Vercel, and LLM-focused tooling. I care about useful software: clear interfaces, maintainable systems, and projects that can be deployed and operated.
 
 ## Selected Work
-
+- [Halo Comp Prep](https://github.com/JamesFincher/halo-competition-lab) - Largest Post-Training Competition Ever - prep
 - [PDFiTT](https://github.com/JamesFincher/PDFiTT) - Markdown-to-PDF web app.
 - [n8n-nodes-roundrobin](https://github.com/JamesFincher/n8n-nodes-roundrobin) - Custom n8n node for round-robin style chat and assignment workflows.
 - [temporal-cognition-openclaw](https://github.com/JamesFincher/temporal-cognition-openclaw) - OpenClaw plugin for temporal awareness, scheduling, and task context.
